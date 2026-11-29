@@ -238,7 +238,8 @@
   "rss:https://www.sciencedaily.com/releases/2026/10/261030003006.htm",
   "rss:https://habr.com/ru/articles/1110106/?utm_campaign=1110106&utm_source=habrahabr&utm_medium=rss",
   "rss:https://habr.com/ru/companies/ruvds/articles/1110272/?utm_campaign=1110272&utm_source=habrahabr&utm_medium=rss",
-  "rss:https://nplus1.ru/news/2026/11/27/speothos-venaticus"
+  "rss:https://nplus1.ru/news/2026/11/27/speothos-venaticus",
+  "dyk:en:... that more than 100 European royals boarded the Cruise of the Kings, a 1954 c"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -436,15 +437,15 @@
   "pixabay-photo:7254940",
   "nasa:PIA21427",
   "commons:97516380",
-  "commons:18002911"
+  "commons:18002911",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/c/cf/Paul_and_Frederica_of_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 164,
- "last_post": "2026-11-28T21:01+03:00",
+ "posts": 165,
+ "last_post": "2026-11-29T09:01+03:00",
  "recent_topics": [
   "general",
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -453,6 +454,7 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -462,5 +464,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-11-28 21:00"
+ "last_slot": "2026-11-29 09:00"
 }
