@@ -239,7 +239,8 @@
   "rss:https://habr.com/ru/articles/1110106/?utm_campaign=1110106&utm_source=habrahabr&utm_medium=rss",
   "rss:https://habr.com/ru/companies/ruvds/articles/1110272/?utm_campaign=1110272&utm_source=habrahabr&utm_medium=rss",
   "rss:https://nplus1.ru/news/2026/11/27/speothos-venaticus",
-  "dyk:en:... that more than 100 European royals boarded the Cruise of the Kings, a 1954 c"
+  "dyk:en:... that more than 100 European royals boarded the Cruise of the Kings, a 1954 c",
+  "rss:https://www.smithsonianmag.com/smart-news/when-jane-austen-took-a-turn-about-the-ballroom-in-bath-ancient-roman-artifacts-were-hiding-beneath-her-feet-now-archaeologists-have-finally-found-them-180989592/"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -438,14 +439,14 @@
   "nasa:PIA21427",
   "commons:97516380",
   "commons:18002911",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/c/cf/Paul_and_Frederica_of_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/c/cf/Paul_and_Frederica_of_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:6050606"
  ],
- "posts": 165,
- "last_post": "2026-11-29T09:01+03:00",
+ "posts": 166,
+ "last_post": "2026-11-29T13:01+03:00",
  "recent_topics": [
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -454,6 +455,7 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -464,5 +466,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-11-29 09:00"
+ "last_slot": "2026-11-29 13:00"
 }
