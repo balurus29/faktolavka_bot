@@ -245,7 +245,8 @@
   "wiki:Уравнения Максвелла",
   "wiki:Шрёдингер, Эрвин",
   "rss:https://www.sciencedaily.com/releases/2026/05/260502233859.htm",
-  "wiki:Дендритные клетки"
+  "wiki:Дендритные клетки",
+  "rss:https://elementy.ru/novosti_nauki/434441/Na_yugo_zapade_Kitaya_denisovtsy_zhili_v_okhotnichem_rayu"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -450,12 +451,12 @@
   "commons:831224",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:164032961",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/3/3b/Dendritic_cell.JPG?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/3/3b/Dendritic_cell.JPG?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:32295702"
  ],
- "posts": 171,
- "last_post": "2026-11-30T18:01+03:00",
+ "posts": 172,
+ "last_post": "2026-11-30T21:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -474,7 +475,8 @@
   "general",
   "general",
   "general",
-  "pop"
+  "pop",
+  "general"
  ],
- "last_slot": "2026-11-30 18:00"
+ "last_slot": "2026-11-30 21:00"
 }
