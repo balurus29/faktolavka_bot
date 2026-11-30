@@ -244,7 +244,8 @@
   "dyk:en:... that Nan Wood Graham, the sister of painter Grant Wood, posed for her brothe",
   "wiki:Уравнения Максвелла",
   "wiki:Шрёдингер, Эрвин",
-  "rss:https://www.sciencedaily.com/releases/2026/05/260502233859.htm"
+  "rss:https://www.sciencedaily.com/releases/2026/05/260502233859.htm",
+  "wiki:Дендритные клетки"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -448,12 +449,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/4/40/Nan_Wood_Graham%2C_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:831224",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/2/2e/Erwin_Schr%C3%B6dinger_%281933%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "commons:164032961"
+  "commons:164032961",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/3/3b/Dendritic_cell.JPG?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 170,
- "last_post": "2026-11-30T13:01+03:00",
+ "posts": 171,
+ "last_post": "2026-11-30T18:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -472,7 +473,8 @@
   "general",
   "general",
   "general",
-  "general"
+  "general",
+  "pop"
  ],
- "last_slot": "2026-11-30 13:00"
+ "last_slot": "2026-11-30 18:00"
 }
