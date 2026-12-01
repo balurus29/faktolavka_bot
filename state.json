@@ -248,7 +248,10 @@
   "wiki:Дендритные клетки",
   "rss:https://elementy.ru/novosti_nauki/434441/Na_yugo_zapade_Kitaya_denisovtsy_zhili_v_okhotnichem_rayu",
   "wiki:РА3",
-  "otd:1988:захват автобуса с детьми в Орджоникидзе (ныне — Владикавказ)"
+  "otd:1988:захват автобуса с детьми в Орджоникидзе (ныне — Владикавказ)",
+  "dyk:en:... that Francis Rose plantations in Jamaica included Old Works, New Works, and ",
+  "dyk:en:... that Abdulatif Tiyua was first imprisoned for fighting for the Ugandan gover",
+  "dyk:en:... that the Revolution of 1719 ended the rule of the lords proprietors in South"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -455,13 +458,13 @@
   "commons:164032961",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/3/3b/Dendritic_cell.JPG?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:32295702",
-  "commons:122586546"
+  "commons:122586546",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Revolution_of_1719_%28cropped%29.jpg/1280px-Revolution_of_1719_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 173,
- "last_post": "2026-12-01T09:01+03:00",
+ "posts": 174,
+ "last_post": "2026-12-01T13:01+03:00",
  "recent_topics": [
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -478,8 +481,9 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-01 09:00"
+ "last_slot": "2026-12-01 13:00"
 }
