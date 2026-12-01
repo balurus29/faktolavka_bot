@@ -251,7 +251,9 @@
   "otd:1988:захват автобуса с детьми в Орджоникидзе (ныне — Владикавказ)",
   "dyk:en:... that Francis Rose plantations in Jamaica included Old Works, New Works, and ",
   "dyk:en:... that Abdulatif Tiyua was first imprisoned for fighting for the Ugandan gover",
-  "dyk:en:... that the Revolution of 1719 ended the rule of the lords proprietors in South"
+  "dyk:en:... that the Revolution of 1719 ended the rule of the lords proprietors in South",
+  "rss:https://www.nkj.ru/news/60873/",
+  "dyk:en:... that Poland has over 2,000 nature reserves, the first of which were created "
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -459,12 +461,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/3/3b/Dendritic_cell.JPG?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:32295702",
   "commons:122586546",
-  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Revolution_of_1719_%28cropped%29.jpg/1280px-Revolution_of_1719_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Revolution_of_1719_%28cropped%29.jpg/1280px-Revolution_of_1719_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/d/df/Cisy06%28js%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 174,
- "last_post": "2026-12-01T13:01+03:00",
+ "posts": 175,
+ "last_post": "2026-12-01T18:01+03:00",
  "recent_topics": [
-  "general",
   "pop",
   "general",
   "general",
@@ -481,9 +483,10 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-01 13:00"
+ "last_slot": "2026-12-01 18:00"
 }
