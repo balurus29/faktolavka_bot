@@ -256,7 +256,9 @@
   "dyk:en:... that Poland has over 2,000 nature reserves, the first of which were created ",
   "rss:https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
   "rss:https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-  "wiki:en:Fakhr al-Din II"
+  "wiki:en:Fakhr al-Din II",
+  "rss:https://habr.com/ru/companies/ua-hosting/articles/1110250/?utm_campaign=1110250&utm_source=habrahabr&utm_medium=rss",
+  "rss:https://www.sciencedaily.com/releases/2026/11/261104084011.htm"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -467,12 +469,12 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Revolution_of_1719_%28cropped%29.jpg/1280px-Revolution_of_1719_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/d/df/Cisy06%28js%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "pixabay-photo:3197611",
-  "commons:81706880"
+  "commons:81706880",
+  "commons:139367891"
  ],
- "posts": 177,
- "last_post": "2026-12-02T09:01+03:00",
+ "posts": 178,
+ "last_post": "2026-12-02T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -491,7 +493,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-02 09:00"
+ "last_slot": "2026-12-02 13:00"
 }
