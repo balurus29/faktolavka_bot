@@ -272,7 +272,8 @@
   "rss:https://elementy.ru/novosti_nauki/434442/Drevneyshiy_osminog_okazalsya_nautilusom",
   "wiki:Гадкие лебеди (повесть)",
   "wiki:Гарри Поттер и философский камень (фильм)",
-  "rss:https://www.sciencedaily.com/releases/2026/10/261015073220.htm"
+  "rss:https://www.sciencedaily.com/releases/2026/10/261015073220.htm",
+  "rss:https://habr.com/ru/articles/1110966/?utm_campaign=1110966&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -493,12 +494,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/4/46/Lick_Observatory-West_Front.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "pixabay-photo:10510100",
   "pixabay-photo:68941",
-  "pixabay-photo:1608411"
+  "pixabay-photo:1608411",
+  "pixabay-photo:9670838"
  ],
- "posts": 187,
- "last_post": "2026-12-04T18:01+03:00",
+ "posts": 188,
+ "last_post": "2026-12-04T21:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "pop",
@@ -517,7 +518,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-04 18:00"
+ "last_slot": "2026-12-04 21:00"
 }
