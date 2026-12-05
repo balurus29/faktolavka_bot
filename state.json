@@ -274,7 +274,8 @@
   "wiki:Гарри Поттер и философский камень (фильм)",
   "rss:https://www.sciencedaily.com/releases/2026/10/261015073220.htm",
   "rss:https://habr.com/ru/articles/1110966/?utm_campaign=1110966&utm_source=habrahabr&utm_medium=rss",
-  "rss:https://habr.com/ru/articles/1115860/?utm_campaign=1115860&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1115860/?utm_campaign=1115860&utm_source=habrahabr&utm_medium=rss",
+  "wiki:Флуер"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -497,13 +498,14 @@
   "pixabay-photo:68941",
   "pixabay-photo:1608411",
   "pixabay-photo:9670838",
-  "commons:49253961"
+  "commons:49253961",
+  "commons:949827"
  ],
- "posts": 189,
- "last_post": "2026-12-05T09:01+03:00",
+ "posts": 190,
+ "last_post": "2026-12-05T13:01+03:00",
  "recent_topics": [
-  "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -523,5 +525,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-05 09:00"
+ "last_slot": "2026-12-05 13:00"
 }
