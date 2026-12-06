@@ -281,7 +281,8 @@
   "rss:https://habr.com/ru/companies/megafon/articles/1115586/?utm_campaign=1115586&utm_source=habrahabr&utm_medium=rss",
   "rss:https://elementy.ru/novosti_nauki/434443/Chuzhie_protiv_amfibiy_opisan_pervyy_sluchay_perekhoda_piyavok_k_endoparazitizmu_v_Azii",
   "wiki:Национальная баскетбольная ассоциация",
-  "rss:https://www.techinsider.ru/popmem/1751057-bystryi-test-na-vnimatelnost-naidite-na-kartinke-chislo-303/"
+  "rss:https://www.techinsider.ru/popmem/1751057-bystryi-test-na-vnimatelnost-naidite-na-kartinke-chislo-303/",
+  "dyk:en:... that Jenny Kim's victory in the 2017 Miss Supranational beauty pageant (fina"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -509,10 +510,11 @@
   "commons:6378925",
   "commons:173344506",
   "pixabay-photo:762548",
-  "pixabay-photo:2815641"
+  "pixabay-photo:2815641",
+  "commons:109300207"
  ],
- "posts": 194,
- "last_post": "2026-12-06T13:02+03:00",
+ "posts": 195,
+ "last_post": "2026-12-06T18:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -535,5 +537,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-06 13:00"
+ "last_slot": "2026-12-06 18:00"
 }
