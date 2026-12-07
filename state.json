@@ -286,7 +286,10 @@
   "rss:https://habr.com/ru/articles/1112040/?utm_campaign=1112040&utm_source=habrahabr&utm_medium=rss",
   "rss:https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/",
   "wiki:en:Tabloid Junkie",
-  "rss:https://habr.com/ru/articles/1114582/?utm_campaign=1114582&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1114582/?utm_campaign=1114582&utm_source=habrahabr&utm_medium=rss",
+  "wiki:Темнолицая тростниковая танагра",
+  "rss:https://www.smithsonianmag.com/smart-news/a-modern-forensic-investigation-reveals-the-cause-of-death-of-a-2000-year-old-body-found-in-an-bog-in-northern-ireland-180989898/",
+  "otd:1676:в журнале Journal des sçavans написали об измерении скорости"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -519,10 +522,11 @@
   "commons:8791097",
   "commons:83065220",
   "card:wiki:en:Tabloid Junkie",
-  "pixabay-photo:1839406"
+  "pixabay-photo:1839406",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/5/5d/1665_journal_des_scavans_title.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 199,
- "last_post": "2026-12-07T18:01+03:00",
+ "posts": 200,
+ "last_post": "2026-12-07T21:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -541,9 +545,9 @@
   "general",
   "general",
   "general",
-  "general",
   "pop",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-07 18:00"
+ "last_slot": "2026-12-07 21:00"
 }
