@@ -283,7 +283,8 @@
   "wiki:Национальная баскетбольная ассоциация",
   "rss:https://www.techinsider.ru/popmem/1751057-bystryi-test-na-vnimatelnost-naidite-na-kartinke-chislo-303/",
   "dyk:en:... that Jenny Kim's victory in the 2017 Miss Supranational beauty pageant (fina",
-  "rss:https://habr.com/ru/articles/1112040/?utm_campaign=1112040&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1112040/?utm_campaign=1112040&utm_source=habrahabr&utm_medium=rss",
+  "rss:https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -513,10 +514,11 @@
   "pixabay-photo:762548",
   "pixabay-photo:2815641",
   "commons:109300207",
-  "commons:8791097"
+  "commons:8791097",
+  "commons:83065220"
  ],
- "posts": 196,
- "last_post": "2026-12-06T21:01+03:00",
+ "posts": 197,
+ "last_post": "2026-12-07T09:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -539,5 +541,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-06 21:00"
+ "last_slot": "2026-12-07 09:00"
 }
