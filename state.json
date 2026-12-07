@@ -284,7 +284,8 @@
   "rss:https://www.techinsider.ru/popmem/1751057-bystryi-test-na-vnimatelnost-naidite-na-kartinke-chislo-303/",
   "dyk:en:... that Jenny Kim's victory in the 2017 Miss Supranational beauty pageant (fina",
   "rss:https://habr.com/ru/articles/1112040/?utm_campaign=1112040&utm_source=habrahabr&utm_medium=rss",
-  "rss:https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/"
+  "rss:https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/",
+  "wiki:en:Tabloid Junkie"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -515,10 +516,11 @@
   "pixabay-photo:2815641",
   "commons:109300207",
   "commons:8791097",
-  "commons:83065220"
+  "commons:83065220",
+  "card:wiki:en:Tabloid Junkie"
  ],
- "posts": 197,
- "last_post": "2026-12-07T09:01+03:00",
+ "posts": 198,
+ "last_post": "2026-12-07T13:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -539,7 +541,7 @@
   "general",
   "general",
   "general",
-  "general"
+  "pop"
  ],
- "last_slot": "2026-12-07 09:00"
+ "last_slot": "2026-12-07 13:00"
 }
