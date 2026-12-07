@@ -285,7 +285,8 @@
   "dyk:en:... that Jenny Kim's victory in the 2017 Miss Supranational beauty pageant (fina",
   "rss:https://habr.com/ru/articles/1112040/?utm_campaign=1112040&utm_source=habrahabr&utm_medium=rss",
   "rss:https://www.smithsonianmag.com/smart-news/what-can-300-years-of-european-portraits-reveal-about-evolving-beauty-standards-180989931/",
-  "wiki:en:Tabloid Junkie"
+  "wiki:en:Tabloid Junkie",
+  "rss:https://habr.com/ru/articles/1114582/?utm_campaign=1114582&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -517,10 +518,11 @@
   "commons:109300207",
   "commons:8791097",
   "commons:83065220",
-  "card:wiki:en:Tabloid Junkie"
+  "card:wiki:en:Tabloid Junkie",
+  "pixabay-photo:1839406"
  ],
- "posts": 198,
- "last_post": "2026-12-07T13:01+03:00",
+ "posts": 199,
+ "last_post": "2026-12-07T18:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -540,8 +542,8 @@
   "general",
   "general",
   "general",
-  "general",
-  "pop"
+  "pop",
+  "general"
  ],
- "last_slot": "2026-12-07 13:00"
+ "last_slot": "2026-12-07 18:00"
 }
