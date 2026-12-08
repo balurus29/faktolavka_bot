@@ -291,7 +291,9 @@
   "rss:https://www.smithsonianmag.com/smart-news/a-modern-forensic-investigation-reveals-the-cause-of-death-of-a-2000-year-old-body-found-in-an-bog-in-northern-ireland-180989898/",
   "otd:1676:в журнале Journal des sçavans написали об измерении скорости",
   "dyk:en:... that Horace Greeley died shortly after he lost the U.S. Presidency to Ulysse",
-  "wiki:Габель, Людмила Орестовна"
+  "wiki:Габель, Людмила Орестовна",
+  "wiki:en:Van Buren raid",
+  "wiki:en:Variegated fairywren"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -526,12 +528,12 @@
   "card:wiki:en:Tabloid Junkie",
   "pixabay-photo:1839406",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/5/5d/1665_journal_des_scavans_title.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "commons:183425091"
+  "commons:183425091",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Variegated_Fairy-wren_-_Kurnell_%28cropped%29.jpg/1280px-Variegated_Fairy-wren_-_Kurnell_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 201,
- "last_post": "2026-12-08T09:01+03:00",
+ "posts": 202,
+ "last_post": "2026-12-08T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -550,7 +552,8 @@
   "pop",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-08 09:00"
+ "last_slot": "2026-12-08 13:00"
 }
