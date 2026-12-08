@@ -289,7 +289,9 @@
   "rss:https://habr.com/ru/articles/1114582/?utm_campaign=1114582&utm_source=habrahabr&utm_medium=rss",
   "wiki:Темнолицая тростниковая танагра",
   "rss:https://www.smithsonianmag.com/smart-news/a-modern-forensic-investigation-reveals-the-cause-of-death-of-a-2000-year-old-body-found-in-an-bog-in-northern-ireland-180989898/",
-  "otd:1676:в журнале Journal des sçavans написали об измерении скорости"
+  "otd:1676:в журнале Journal des sçavans написали об измерении скорости",
+  "dyk:en:... that Horace Greeley died shortly after he lost the U.S. Presidency to Ulysse",
+  "wiki:Габель, Людмила Орестовна"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -523,12 +525,12 @@
   "commons:83065220",
   "card:wiki:en:Tabloid Junkie",
   "pixabay-photo:1839406",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/5/5d/1665_journal_des_scavans_title.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/5/5d/1665_journal_des_scavans_title.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:183425091"
  ],
- "posts": 200,
- "last_post": "2026-12-07T21:01+03:00",
+ "posts": 201,
+ "last_post": "2026-12-08T09:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -547,7 +549,8 @@
   "general",
   "pop",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-07 21:00"
+ "last_slot": "2026-12-08 09:00"
 }
