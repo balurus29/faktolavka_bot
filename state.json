@@ -299,7 +299,9 @@
   "rss:https://www.nkj.ru/prtnews/60974/",
   "wiki:Церковь Востока",
   "wiki:Чапаев, Василий Иванович",
-  "wiki:Человек флоресский"
+  "wiki:Человек флоресский",
+  "rss:https://habr.com/ru/companies/ibs/articles/1115868/?utm_campaign=1115868&utm_source=habrahabr&utm_medium=rss",
+  "rss:https://habr.com/ru/articles/1113380/?utm_campaign=1113380&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -538,12 +540,12 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Variegated_Fairy-wren_-_Kurnell_%28cropped%29.jpg/1280px-Variegated_Fairy-wren_-_Kurnell_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "commons:32260274",
   "commons:11717637",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/10/Homo_floresiensis.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/10/Homo_floresiensis.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "pixabay-photo:2838921"
  ],
- "posts": 205,
- "last_post": "2026-12-09T09:01+03:00",
+ "posts": 206,
+ "last_post": "2026-12-09T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -562,7 +564,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-09 09:00"
+ "last_slot": "2026-12-09 13:00"
 }
