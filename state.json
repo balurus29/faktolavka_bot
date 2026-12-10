@@ -303,7 +303,8 @@
   "rss:https://habr.com/ru/companies/ibs/articles/1115868/?utm_campaign=1115868&utm_source=habrahabr&utm_medium=rss",
   "rss:https://habr.com/ru/articles/1113380/?utm_campaign=1113380&utm_source=habrahabr&utm_medium=rss",
   "wiki:Зашквара, Василий Григорьевич",
-  "wiki:Фермер Джайлс из Хэма"
+  "wiki:Фермер Джайлс из Хэма",
+  "dyk:en:... that Du Xinwu opium habit led his teacher to dangle him by the hair from a b"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -544,12 +545,12 @@
   "commons:11717637",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/10/Homo_floresiensis.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "pixabay-photo:2838921",
-  "commons:14407440"
+  "commons:14407440",
+  "commons:31417627"
  ],
- "posts": 207,
- "last_post": "2026-12-09T21:01+03:00",
+ "posts": 208,
+ "last_post": "2026-12-10T09:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -568,7 +569,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-09 21:00"
+ "last_slot": "2026-12-10 09:00"
 }
