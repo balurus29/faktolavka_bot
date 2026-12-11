@@ -309,7 +309,9 @@
   "dyk:en:... that Valentin Wolfenstein owned the first successful photography studio in L",
   "wiki:en:Tabley House",
   "wiki:Аденоассоциированный вирус",
-  "wiki:Васенков, Михаил Анатольевич"
+  "wiki:Васенков, Михаил Анатольевич",
+  "otd:1927:китайские коммунисты овладели городом Гуанчжоу.",
+  "otd:1659:Курляндия уступила голландцам остров Тобаго."
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -554,12 +556,12 @@
   "commons:31417627",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/4/4a/Valentin_Wolfenstein_1880-tal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/f/f8/Adeno-associated_viruses.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/8/87/Juan_Lazaro_mug_shot.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/8/87/Juan_Lazaro_mug_shot.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:10847937"
  ],
- "posts": 211,
- "last_post": "2026-12-10T21:01+03:00",
+ "posts": 212,
+ "last_post": "2026-12-11T09:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -578,7 +580,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-10 21:00"
+ "last_slot": "2026-12-11 09:00"
 }
