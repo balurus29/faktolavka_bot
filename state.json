@@ -320,7 +320,8 @@
   "wiki:Израиль",
   "rss:https://habr.com/ru/articles/1118640/?utm_campaign=1118640&utm_source=habrahabr&utm_medium=rss",
   "dyk:en:... that according to its president Said Iqbal, Indonesia's Labour Party would f",
-  "dyk:en:... that Lord Dunsany's story \"The Fortress Unvanquishable, Save for Sacnoth\" ma"
+  "dyk:en:... that Lord Dunsany's story \"The Fortress Unvanquishable, Save for Sacnoth\" ma",
+  "dyk:en:... that Ludwig Ferdinand Huber wrote the text for a book with humorous illustra"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -571,13 +572,14 @@
   "pixabay-photo:10525605",
   "commons:195935291",
   "commons:163585992",
-  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg/1280px-The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg/1280px-The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "commons:110787131"
  ],
- "posts": 216,
- "last_post": "2026-12-12T09:01+03:00",
+ "posts": 217,
+ "last_post": "2026-12-12T13:01+03:00",
  "recent_topics": [
-  "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -597,5 +599,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-12 09:00"
+ "last_slot": "2026-12-12 13:00"
 }
