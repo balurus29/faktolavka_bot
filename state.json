@@ -318,7 +318,9 @@
   "wiki:Искусство Тямпы",
   "wiki:И Густи Нгурах Рай",
   "wiki:Израиль",
-  "rss:https://habr.com/ru/articles/1118640/?utm_campaign=1118640&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1118640/?utm_campaign=1118640&utm_source=habrahabr&utm_medium=rss",
+  "dyk:en:... that according to its president Said Iqbal, Indonesia's Labour Party would f",
+  "dyk:en:... that Lord Dunsany's story \"The Fortress Unvanquishable, Save for Sacnoth\" ma"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -568,12 +570,12 @@
   "pixabay-photo:4421731",
   "pixabay-photo:10525605",
   "commons:195935291",
-  "commons:163585992"
+  "commons:163585992",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg/1280px-The_Fortress_Unvanquishable%2C_Save_for_Sacnoth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 215,
- "last_post": "2026-12-11T21:01+03:00",
+ "posts": 216,
+ "last_post": "2026-12-12T09:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "pop",
   "general",
@@ -592,7 +594,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-11 21:00"
+ "last_slot": "2026-12-12 09:00"
 }
