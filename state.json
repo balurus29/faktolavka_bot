@@ -326,7 +326,8 @@
   "dyk:en:... that in England, women found guilty of high treason, petty treason and heres",
   "dyk:en:... that the 126-acre Jacksonville Arboretum & Gardens, which opened , 2008, con",
   "rss:https://www.smithsonianmag.com/smart-news/see-stunning-images-of-the-universe-captured-by-europes-euclid-space-telescope-which-is-buildling-the-biggest-3d-map-of-the-cosmos-180989884/",
-  "otd:1981:Войцех Ярузельский ввёл в ПНР военное положение."
+  "otd:1981:Войцех Ярузельский ввёл в ПНР военное положение.",
+  "rss:https://habr.com/ru/articles/1114272/?utm_campaign=1114272&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -583,12 +584,12 @@
   "commons:116025703",
   "commons:116025706",
   "commons:132999798",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/7/70/Wojciech_Jaruzelski.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/7/70/Wojciech_Jaruzelski.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:65608981"
  ],
- "posts": 221,
- "last_post": "2026-12-13T13:01+03:00",
+ "posts": 222,
+ "last_post": "2026-12-13T18:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -607,7 +608,8 @@
   "pop",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-13 13:00"
+ "last_slot": "2026-12-13 18:00"
 }
