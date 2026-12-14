@@ -330,7 +330,8 @@
   "rss:https://habr.com/ru/articles/1114272/?utm_campaign=1114272&utm_source=habrahabr&utm_medium=rss",
   "rss:https://www.sciencedaily.com/releases/2026/09/260909005212.htm",
   "wiki:en:Fantastic (magazine)",
-  "rss:https://www.techinsider.ru/news/news-1751717-studenty-iz-rossii-vyigrali-serebryanye-medali-na-mejdunarodnoi-olimpiade-po-iskusstvennomu-intellektu/"
+  "rss:https://www.techinsider.ru/news/news-1751717-studenty-iz-rossii-vyigrali-serebryanye-medali-na-mejdunarodnoi-olimpiade-po-iskusstvennomu-intellektu/",
+  "otd:2004:открыт виадук Мийо, один из самых высоких транспортных мосто"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -590,12 +591,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/7/70/Wojciech_Jaruzelski.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:65608981",
   "commons:21912553",
-  "pixabay-photo:491760"
+  "pixabay-photo:491760",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Creissels_et_Viaduct_de_Millau.jpg/1280px-Creissels_et_Viaduct_de_Millau.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 224,
- "last_post": "2026-12-14T09:01+03:00",
+ "posts": 225,
+ "last_post": "2026-12-14T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -614,7 +615,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-14 09:00"
+ "last_slot": "2026-12-14 13:00"
 }
