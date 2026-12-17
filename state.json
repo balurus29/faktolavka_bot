@@ -345,7 +345,8 @@
   "dyk:en:... that the song \"100 Great People Who Made Korea Shine\" mentions Yi Wanyong, w",
   "rss:https://nplus1.ru/news/2026/12/15/openai-beal",
   "dyk:en:... that around 700,000 calls were made using 5&nbsp;Calls to members of the US ",
-  "dyk:en:... that, during the 2012 Weezer Cruise, band members oversaw wedding vow renewa"
+  "dyk:en:... that, during the 2012 Weezer Cruise, band members oversaw wedding vow renewa",
+  "wiki:en:Eadwig"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -617,12 +618,12 @@
   "card:dyk:en:... that the song \"100 Great People Who Made Korea Sh",
   "ai-cf:3225135729771036486",
   "pixabay-photo:3113279",
-  "commons:File:Carnival Fascination.JPG"
+  "commons:File:Carnival Fascination.JPG",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/0/0a/Eadwig_-_MS_Royal_14_B_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 236,
- "last_post": "2026-12-17T09:01+03:00",
+ "posts": 237,
+ "last_post": "2026-12-17T13:01+03:00",
  "recent_topics": [
-  "general",
   "pop",
   "general",
   "general",
@@ -639,9 +640,10 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-17 09:00"
+ "last_slot": "2026-12-17 13:00"
 }
