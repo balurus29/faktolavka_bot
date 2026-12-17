@@ -346,7 +346,8 @@
   "rss:https://nplus1.ru/news/2026/12/15/openai-beal",
   "dyk:en:... that around 700,000 calls were made using 5&nbsp;Calls to members of the US ",
   "dyk:en:... that, during the 2012 Weezer Cruise, band members oversaw wedding vow renewa",
-  "wiki:en:Eadwig"
+  "wiki:en:Eadwig",
+  "wiki:Израильско-иранские отношения"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -619,12 +620,12 @@
   "ai-cf:3225135729771036486",
   "pixabay-photo:3113279",
   "commons:File:Carnival Fascination.JPG",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/0/0a/Eadwig_-_MS_Royal_14_B_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/0/0a/Eadwig_-_MS_Royal_14_B_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "commons:Файл:Shahab-3 Range.jpg"
  ],
- "posts": 237,
- "last_post": "2026-12-17T13:01+03:00",
+ "posts": 238,
+ "last_post": "2026-12-17T18:01+03:00",
  "recent_topics": [
-  "pop",
   "general",
   "general",
   "general",
@@ -640,10 +641,11 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-17 13:00"
+ "last_slot": "2026-12-17 18:00"
 }
