@@ -349,7 +349,8 @@
   "wiki:en:Eadwig",
   "wiki:Израильско-иранские отношения",
   "dyk:en:... that many coral diseases, such as black band disease , are named after their",
-  "rss:https://habr.com/ru/articles/1120138/?utm_campaign=1120138&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1120138/?utm_campaign=1120138&utm_source=habrahabr&utm_medium=rss",
+  "rss:https://habr.com/ru/articles/1120296/?utm_campaign=1120296&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -625,12 +626,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/0/0a/Eadwig_-_MS_Royal_14_B_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:Файл:Shahab-3 Range.jpg",
   "commons:11876677",
-  "ai-cf:6566226371115593245"
+  "ai-cf:6566226371115593245",
+  "pixabay-photo:821559"
  ],
- "posts": 240,
- "last_post": "2026-12-18T09:01+03:00",
+ "posts": 241,
+ "last_post": "2026-12-18T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -649,7 +650,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-18 09:00"
+ "last_slot": "2026-12-18 13:00"
 }
