@@ -356,7 +356,8 @@
   "wiki:en:Oak",
   "rss:https://habr.com/ru/companies/selectel/articles/1118200/?utm_campaign=1118200&utm_source=habrahabr&utm_medium=rss",
   "wiki:en:Ratanakiri province",
-  "rss:https://elementy.ru/novosti_nauki/434444/Drevnie_belki_pomogli_vosstanovit_vneshnost_denisovtsev"
+  "rss:https://elementy.ru/novosti_nauki/434444/Drevnie_belki_pomogli_vosstanovit_vneshnost_denisovtsev",
+  "dyk:en:... that despite lagging attendance at the 1964 New York World's Fair, its organ"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -639,12 +640,12 @@
   "commons:10795871",
   "nasa:PIA10114",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/RattanakiriVillage.jpg/1280px-RattanakiriVillage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "commons:68318157"
+  "commons:68318157",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_York_World%27s_Fair_August_1964.jpeg/1280px-New_York_World%27s_Fair_August_1964.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 246,
- "last_post": "2026-12-19T18:01+03:00",
+ "posts": 247,
+ "last_post": "2026-12-19T21:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -663,7 +664,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-19 18:00"
+ "last_slot": "2026-12-19 21:00"
 }
