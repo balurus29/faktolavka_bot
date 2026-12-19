@@ -353,7 +353,8 @@
   "rss:https://habr.com/ru/articles/1120296/?utm_campaign=1120296&utm_source=habrahabr&utm_medium=rss",
   "rss:https://www.sciencedaily.com/releases/2026/11/261118065531.htm",
   "wiki:Эссекс (королевство)",
-  "wiki:en:Oak"
+  "wiki:en:Oak",
+  "rss:https://habr.com/ru/companies/selectel/articles/1118200/?utm_campaign=1118200&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -633,12 +634,12 @@
   "pixabay-photo:821559",
   "commons:8392803",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/a/af/Quercus_robur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "commons:10795871"
+  "commons:10795871",
+  "nasa:PIA10114"
  ],
- "posts": 243,
- "last_post": "2026-12-18T21:01+03:00",
+ "posts": 244,
+ "last_post": "2026-12-19T09:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -657,7 +658,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-18 21:00"
+ "last_slot": "2026-12-19 09:00"
 }
