@@ -354,7 +354,8 @@
   "rss:https://www.sciencedaily.com/releases/2026/11/261118065531.htm",
   "wiki:Эссекс (королевство)",
   "wiki:en:Oak",
-  "rss:https://habr.com/ru/companies/selectel/articles/1118200/?utm_campaign=1118200&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/companies/selectel/articles/1118200/?utm_campaign=1118200&utm_source=habrahabr&utm_medium=rss",
+  "wiki:en:Ratanakiri province"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -635,12 +636,12 @@
   "commons:8392803",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/a/af/Quercus_robur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "commons:10795871",
-  "nasa:PIA10114"
+  "nasa:PIA10114",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/RattanakiriVillage.jpg/1280px-RattanakiriVillage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 244,
- "last_post": "2026-12-19T09:01+03:00",
+ "posts": 245,
+ "last_post": "2026-12-19T13:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -659,7 +660,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-19 09:00"
+ "last_slot": "2026-12-19 13:00"
 }
