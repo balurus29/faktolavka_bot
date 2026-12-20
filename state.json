@@ -362,7 +362,8 @@
   "otd:1973:боевики ЭТА в Мадриде убили премьер-министра Испании Луиса К",
   "dyk:en:... that the three Michelin star restaurant Sushi Saito is located on the first ",
   "wiki:en:Edward the Elder",
-  "wiki:Маккиннон, Кэтрин Элис"
+  "wiki:Маккиннон, Кэтрин Элис",
+  "rss:https://habr.com/ru/articles/1121612/?utm_campaign=1121612&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -649,12 +650,12 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_York_World%27s_Fair_August_1964.jpeg/1280px-New_York_World%27s_Fair_August_1964.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "pixabay-photo:3005811",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/AV4A3626_%2827474914309%29.jpg/1280px-AV4A3626_%2827474914309%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/6/64/Catharine_MacKinnon%2C_May_2006.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/6/64/Catharine_MacKinnon%2C_May_2006.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "pixabay-photo:4994400"
  ],
- "posts": 250,
- "last_post": "2026-12-20T18:01+03:00",
+ "posts": 251,
+ "last_post": "2026-12-20T21:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "pop",
   "general",
@@ -673,7 +674,8 @@
   "general",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-20 18:00"
+ "last_slot": "2026-12-20 21:00"
 }
