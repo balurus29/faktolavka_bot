@@ -363,7 +363,8 @@
   "dyk:en:... that the three Michelin star restaurant Sushi Saito is located on the first ",
   "wiki:en:Edward the Elder",
   "wiki:Маккиннон, Кэтрин Элис",
-  "rss:https://habr.com/ru/articles/1121612/?utm_campaign=1121612&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1121612/?utm_campaign=1121612&utm_source=habrahabr&utm_medium=rss",
+  "wiki:Великие озёра"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -651,13 +652,14 @@
   "pixabay-photo:3005811",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/AV4A3626_%2827474914309%29.jpg/1280px-AV4A3626_%2827474914309%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/6/64/Catharine_MacKinnon%2C_May_2006.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "pixabay-photo:4994400"
+  "pixabay-photo:4994400",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/6/68/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B5_%D0%BE%D0%B7%D1%91%D1%80%D0%B0.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 251,
- "last_post": "2026-12-20T21:01+03:00",
+ "posts": 252,
+ "last_post": "2026-12-21T09:01+03:00",
  "recent_topics": [
-  "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -677,5 +679,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-20 21:00"
+ "last_slot": "2026-12-21 09:00"
 }
