@@ -367,7 +367,8 @@
   "wiki:Великие озёра",
   "wiki:Шведская геральдика",
   "otd:1968:«Аполлон-8»: старт первого пилотируемого космического корабл",
-  "dyk:en:... that the South Tibetan Detachment inserted the Greater Himalayan Crystalline"
+  "dyk:en:... that the South Tibetan Detachment inserted the Greater Himalayan Crystalline",
+  "rss:https://nplus1.ru/news/2026/12/21/pig-vs-albatrosses"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -660,10 +661,12 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1280px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "commons:37589059",
   "commons:37589191",
-  "commons:37589309"
+  "commons:37589309",
+  "pixabay-photo:3289548",
+  "commons:140667260"
  ],
- "posts": 254,
- "last_post": "2026-12-21T18:01+03:00",
+ "posts": 255,
+ "last_post": "2026-12-21T21:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -686,5 +689,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-21 18:00"
+ "last_slot": "2026-12-21 21:00"
 }
