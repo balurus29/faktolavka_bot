@@ -371,7 +371,8 @@
   "rss:https://nplus1.ru/news/2026/12/21/pig-vs-albatrosses",
   "rss:https://www.sciencedaily.com/releases/2026/10/261009025602.htm",
   "rss:https://habr.com/ru/articles/1122348/?utm_campaign=1122348&utm_source=habrahabr&utm_medium=rss",
-  "otd:1989:объединение Германии: впервые за 28 лет открыт свободный пер"
+  "otd:1989:объединение Германии: впервые за 28 лет открыт свободный пер",
+  "wiki:en:H.M.S. Pinafore"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -669,10 +670,11 @@
   "commons:140667260",
   "pixabay-photo:1438403",
   "pixabay-photo:7182358",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/e/eb/H_m_s_pinafore_restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 258,
- "last_post": "2026-12-22T18:01+03:00",
+ "posts": 259,
+ "last_post": "2026-12-22T21:02+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -693,7 +695,7 @@
   "general",
   "general",
   "general",
-  "general"
+  "pop"
  ],
- "last_slot": "2026-12-22 18:00"
+ "last_slot": "2026-12-22 21:00"
 }
