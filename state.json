@@ -370,7 +370,8 @@
   "dyk:en:... that the South Tibetan Detachment inserted the Greater Himalayan Crystalline",
   "rss:https://nplus1.ru/news/2026/12/21/pig-vs-albatrosses",
   "rss:https://www.sciencedaily.com/releases/2026/10/261009025602.htm",
-  "rss:https://habr.com/ru/articles/1122348/?utm_campaign=1122348&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/articles/1122348/?utm_campaign=1122348&utm_source=habrahabr&utm_medium=rss",
+  "otd:1989:объединение Германии: впервые за 28 лет открыт свободный пер"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -667,10 +668,11 @@
   "pixabay-photo:3289548",
   "commons:140667260",
   "pixabay-photo:1438403",
-  "pixabay-photo:7182358"
+  "pixabay-photo:7182358",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 257,
- "last_post": "2026-12-22T13:01+03:00",
+ "posts": 258,
+ "last_post": "2026-12-22T18:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -693,5 +695,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-22 13:00"
+ "last_slot": "2026-12-22 18:00"
 }
