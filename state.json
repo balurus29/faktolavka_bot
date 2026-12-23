@@ -375,7 +375,8 @@
   "wiki:en:H.M.S. Pinafore",
   "wiki:en:Adelaide leak",
   "otd:1958:открытие Токийской башни.",
-  "dyk:en:... that Major League Baseball pitcher Preston Claiborne is a major contributor "
+  "dyk:en:... that Major League Baseball pitcher Preston Claiborne is a major contributor ",
+  "dyk:en:... that the Rutgers Scarlet Knights field hockey program has played in four dif"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -676,12 +677,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/e/eb/H_m_s_pinafore_restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tokyo_Tower_%2853081687373%29.jpg/1280px-Tokyo_Tower_%2853081687373%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Preston_Claiborne_on_May_22%2C_2013.jpg/1280px-Preston_Claiborne_on_May_22%2C_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Preston_Claiborne_on_May_22%2C_2013.jpg/1280px-Preston_Claiborne_on_May_22%2C_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "pixabay-photo:1537396"
  ],
- "posts": 261,
- "last_post": "2026-12-23T13:01+03:00",
+ "posts": 262,
+ "last_post": "2026-12-23T18:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -700,7 +701,8 @@
   "general",
   "pop",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-23 13:00"
+ "last_slot": "2026-12-23 18:00"
 }
