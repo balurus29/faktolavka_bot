@@ -376,7 +376,8 @@
   "wiki:en:Adelaide leak",
   "otd:1958:открытие Токийской башни.",
   "dyk:en:... that Major League Baseball pitcher Preston Claiborne is a major contributor ",
-  "dyk:en:... that the Rutgers Scarlet Knights field hockey program has played in four dif"
+  "dyk:en:... that the Rutgers Scarlet Knights field hockey program has played in four dif",
+  "dyk:en:... that because of the possibility of dead heats, the number of possible outcom"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -678,12 +679,12 @@
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/e/eb/H_m_s_pinafore_restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tokyo_Tower_%2853081687373%29.jpg/1280px-Tokyo_Tower_%2853081687373%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Preston_Claiborne_on_May_22%2C_2013.jpg/1280px-Preston_Claiborne_on_May_22%2C_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "pixabay-photo:1537396"
+  "pixabay-photo:1537396",
+  "commons:43345804"
  ],
- "posts": 262,
- "last_post": "2026-12-23T18:01+03:00",
+ "posts": 263,
+ "last_post": "2026-12-23T21:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -702,7 +703,8 @@
   "pop",
   "general",
   "general",
+  "general",
   "general"
  ],
- "last_slot": "2026-12-23 18:00"
+ "last_slot": "2026-12-23 21:00"
 }
