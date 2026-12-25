@@ -383,7 +383,12 @@
   "rss:https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
   "otd:1871:в Каире состоялась мировая премьера оперы Верди «Аида».",
   "wiki:en:Calostoma cinnabarinum",
-  "dyk:en:... that the devkit used to develop Jak and Daxter: The Precursor Legacy had to "
+  "dyk:en:... that the devkit used to develop Jak and Daxter: The Precursor Legacy had to ",
+  "wiki:en:U-10-class submarine",
+  "wiki:Бадд, Брайан",
+  "wiki:Барлеттский вызов",
+  "wiki:Байло (должность)",
+  "dyk:en:... that Super Mario&nbsp;64 has been the subject of medical literature showing "
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -692,12 +697,12 @@
   "pixabay-photo:7642320",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/0/04/Nile_Corniche_1.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Calostoma_cinnabarina3.jpg/1280px-Calostoma_cinnabarina3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "commons:54841043"
+  "commons:54841043",
+  "commons:File:Shigeru Miyamoto 20230526.jpg"
  ],
- "posts": 269,
- "last_post": "2026-12-25T13:01+03:00",
+ "posts": 270,
+ "last_post": "2026-12-25T18:01+03:00",
  "recent_topics": [
-  "general",
   "general",
   "general",
   "general",
@@ -716,7 +721,8 @@
   "general",
   "general",
   "general",
-  "pop"
+  "pop",
+  "general"
  ],
- "last_slot": "2026-12-25 13:00"
+ "last_slot": "2026-12-25 18:00"
 }
