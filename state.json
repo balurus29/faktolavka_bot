@@ -391,7 +391,9 @@
   "dyk:en:... that Super Mario&nbsp;64 has been the subject of medical literature showing ",
   "dyk:en:... that in its two years of existence, the Hunter River Railway Company initiat",
   "wiki:Жизнь Галилея",
-  "otd:2004:землетрясение и последующее цунами в Индийском океане унесли"
+  "otd:2004:землетрясение и последующее цунами в Индийском океане унесли",
+  "rss:https://habr.com/ru/articles/1124258/?utm_campaign=1124258&utm_source=habrahabr&utm_medium=rss",
+  "dyk:en:... that the German tenor Markus Brutscher performed the part of Saul in Reinhar"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -703,17 +705,17 @@
   "commons:54841043",
   "commons:File:Shigeru Miyamoto 20230526.jpg",
   "commons:41927234",
-  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/1280px-2004-tsunami.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/1280px-2004-tsunami.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "pixabay-photo:10189575"
  ],
- "posts": 272,
- "last_post": "2026-12-26T09:01+03:00",
+ "posts": 273,
+ "last_post": "2026-12-26T13:01+03:00",
  "recent_topics": [
   "general",
   "general",
   "general",
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -725,9 +727,10 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-26 09:00"
+ "last_slot": "2026-12-26 13:00"
 }
