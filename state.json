@@ -389,7 +389,9 @@
   "wiki:Барлеттский вызов",
   "wiki:Байло (должность)",
   "dyk:en:... that Super Mario&nbsp;64 has been the subject of medical literature showing ",
-  "dyk:en:... that in its two years of existence, the Hunter River Railway Company initiat"
+  "dyk:en:... that in its two years of existence, the Hunter River Railway Company initiat",
+  "wiki:Жизнь Галилея",
+  "otd:2004:землетрясение и последующее цунами в Индийском океане унесли"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -700,10 +702,11 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Calostoma_cinnabarina3.jpg/1280px-Calostoma_cinnabarina3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "commons:54841043",
   "commons:File:Shigeru Miyamoto 20230526.jpg",
-  "commons:41927234"
+  "commons:41927234",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/1280px-2004-tsunami.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 271,
- "last_post": "2026-12-25T21:01+03:00",
+ "posts": 272,
+ "last_post": "2026-12-26T09:01+03:00",
  "recent_topics": [
   "general",
   "general",
@@ -711,7 +714,6 @@
   "general",
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -723,8 +725,9 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-25 21:00"
+ "last_slot": "2026-12-26 09:00"
 }
