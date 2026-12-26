@@ -394,7 +394,9 @@
   "otd:2004:землетрясение и последующее цунами в Индийском океане унесли",
   "rss:https://habr.com/ru/articles/1124258/?utm_campaign=1124258&utm_source=habrahabr&utm_medium=rss",
   "dyk:en:... that the German tenor Markus Brutscher performed the part of Saul in Reinhar",
-  "dyk:en:... that a disc jockey resigned from his post at KWJB in Globe, Arizona, to work"
+  "dyk:en:... that a disc jockey resigned from his post at KWJB in Globe, Arizona, to work",
+  "rss:https://www.nkj.ru/news/61338/",
+  "otd:1606:постановка трагедии «Король Лир» перед королём Яковом I."
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -708,15 +710,15 @@
   "commons:41927234",
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/1280px-2004-tsunami.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "pixabay-photo:10189575",
-  "pixabay-photo:2130806"
+  "pixabay-photo:2130806",
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/b/ba/Houghton_STC_22292_-_M._William_Shak-speare%2C_1608.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  ],
- "posts": 274,
- "last_post": "2026-12-26T18:01+03:00",
+ "posts": 275,
+ "last_post": "2026-12-26T21:01+03:00",
  "recent_topics": [
   "general",
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -728,11 +730,12 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
   "general",
   "general"
  ],
- "last_slot": "2026-12-26 18:00"
+ "last_slot": "2026-12-26 21:00"
 }
