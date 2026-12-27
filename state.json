@@ -397,7 +397,9 @@
   "dyk:en:... that a disc jockey resigned from his post at KWJB in Globe, Arizona, to work",
   "rss:https://www.nkj.ru/news/61338/",
   "otd:1606:постановка трагедии «Король Лир» перед королём Яковом I.",
-  "rss:https://habr.com/ru/companies/ua-hosting/articles/1117820/?utm_campaign=1117820&utm_source=habrahabr&utm_medium=rss"
+  "rss:https://habr.com/ru/companies/ua-hosting/articles/1117820/?utm_campaign=1117820&utm_source=habrahabr&utm_medium=rss",
+  "wiki:Марайа (остров, Тасмания)",
+  "dyk:en:... that Hong Kong's Cathedral of the Immaculate Conception was officially opene"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -713,13 +715,13 @@
   "pixabay-photo:10189575",
   "pixabay-photo:2130806",
   "wiki-img:https://upload.wikimedia.org/wikipedia/commons/b/ba/Houghton_STC_22292_-_M._William_Shak-speare%2C_1608.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "nasa:GRC-2023-C-10425"
+  "nasa:GRC-2023-C-10425",
+  "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/HK_Mid-Levels_%E5%A0%85%E9%81%93_Caine_Road_%E6%98%8E%E6%84%9B%E5%A0%85%E9%81%93%E4%B8%AD%E5%BF%83_Caritas_Centre_%E9%A6%99%E6%B8%AF%E8%81%96%E6%AF%8D%E7%84%A1%E5%8E%9F%E7%BD%AA%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82_Immaculate_Conception_Cathedral_of_Hong_Kong_January_2020_SS2_12.jpg/1280px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  ],
- "posts": 276,
- "last_post": "2026-12-27T09:01+03:00",
+ "posts": 277,
+ "last_post": "2026-12-27T13:01+03:00",
  "recent_topics": [
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -731,6 +733,7 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -739,5 +742,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-27 09:00"
+ "last_slot": "2026-12-27 13:00"
 }
