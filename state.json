@@ -396,7 +396,8 @@
   "dyk:en:... that the German tenor Markus Brutscher performed the part of Saul in Reinhar",
   "dyk:en:... that a disc jockey resigned from his post at KWJB in Globe, Arizona, to work",
   "rss:https://www.nkj.ru/news/61338/",
-  "otd:1606:постановка трагедии «Король Лир» перед королём Яковом I."
+  "otd:1606:постановка трагедии «Король Лир» перед королём Яковом I.",
+  "rss:https://habr.com/ru/companies/ua-hosting/articles/1117820/?utm_campaign=1117820&utm_source=habrahabr&utm_medium=rss"
  ],
  "used_media": [
   "pixabay-photo:3315817",
@@ -711,14 +712,14 @@
   "wiki-img:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/1280px-2004-tsunami.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "pixabay-photo:10189575",
   "pixabay-photo:2130806",
-  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/b/ba/Houghton_STC_22292_-_M._William_Shak-speare%2C_1608.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "wiki-img:https://upload.wikimedia.org/wikipedia/commons/b/ba/Houghton_STC_22292_-_M._William_Shak-speare%2C_1608.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "nasa:GRC-2023-C-10425"
  ],
- "posts": 275,
- "last_post": "2026-12-26T21:01+03:00",
+ "posts": 276,
+ "last_post": "2026-12-27T09:01+03:00",
  "recent_topics": [
   "general",
   "general",
-  "general",
   "pop",
   "general",
   "general",
@@ -730,6 +731,7 @@
   "general",
   "general",
   "pop",
+  "general",
   "general",
   "general",
   "general",
@@ -737,5 +739,5 @@
   "general",
   "general"
  ],
- "last_slot": "2026-12-26 21:00"
+ "last_slot": "2026-12-27 09:00"
 }
